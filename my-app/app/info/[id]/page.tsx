@@ -1,4 +1,4 @@
-const infoParamPage = async ({ params }) => {
+const infoParamPage = async ({ params }: { params: Promise<{ id: string }> }) => {
     const { id } = await params;
     return (
         <>
