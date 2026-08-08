@@ -9,8 +9,18 @@ const nextConfig: NextConfig = {
         hostname: "fastly.picsum.photos",
         pathname: "/**",
       },
+      {
+        protocol: "https",
+        hostname: "images-ext-1.discordapp.net",
+        pathname: "/**",
+      },
+      {
+        protocol: "https",
+        hostname: "images.dmc.tv",
+        pathname: "/**",
+      },
     ],
-  }
+  },
 };
 
 export default nextConfig;
